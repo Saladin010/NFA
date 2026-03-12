@@ -1,0 +1,14 @@
+D:\Projects\NFA\NFA\bin\Debug\net10.0\NFA.exe
+D:\Projects\NFA\NFA\bin\Debug\net10.0\NFA.deps.json
+D:\Projects\NFA\NFA\bin\Debug\net10.0\NFA.runtimeconfig.json
+D:\Projects\NFA\NFA\bin\Debug\net10.0\NFA.dll
+D:\Projects\NFA\NFA\bin\Debug\net10.0\NFA.pdb
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.AssemblyInfoInputs.cache
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.AssemblyInfo.cs
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.csproj.CoreCompileInputs.cache
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.dll
+D:\Projects\NFA\NFA\obj\Debug\net10.0\refint\NFA.dll
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.pdb
+D:\Projects\NFA\NFA\obj\Debug\net10.0\NFA.genruntimeconfig.cache
+D:\Projects\NFA\NFA\obj\Debug\net10.0\ref\NFA.dll
